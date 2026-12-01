@@ -1,0 +1,18 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+checkouts/
+.cache/
+cache/
+/workspace/
+
+# Go build and test artifacts
+/bin/
+*.test
+coverage.out
+coverage/
+
+# Terraform diagnostics
+crash.log
+crash.*.log
