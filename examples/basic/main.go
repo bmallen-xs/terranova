@@ -12,7 +12,7 @@ import (
 	"os/signal"
 	"strings"
 
-	"github.com/bmallen/terranova"
+	"github.com/bmallen-xs/terranova"
 )
 
 func main() {

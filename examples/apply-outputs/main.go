@@ -10,7 +10,7 @@ import (
 	"os"
 	"os/signal"
 
-	"github.com/bmallen/terranova"
+	"github.com/bmallen-xs/terranova"
 )
 
 func main() {
